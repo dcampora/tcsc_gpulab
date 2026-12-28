@@ -5,6 +5,8 @@ Welcome to the Heterogeneous Computing lab session of the thematic CERN School o
 
 Open the jupyter notebook containing the exercises `exercises.ipynb` by clicking on it and follow the instructions there.
 
+The [LLM Inference Optimisation lab](llm-inference/exercises.ipynb) has a CPU demo and six CUDA exercises for a T4 or fractional A100. See the [setup instructions](llm-inference/README.md) to run it in JupyterLab.
+
 Below are the links to the files that require editing during the exercise. Click on them to open them in a separate browser tab.
 
 Exercises:
